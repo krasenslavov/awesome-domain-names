@@ -26,6 +26,7 @@ Tools, data and reading for choosing a name, checking whether it is free, learni
 - [Lean Domain Search](https://leandomainsearch.com/) - Keyword search that shows only names that are free.
 - [NameDaemon Domain Name Generator](https://namedaemon.com/tools/domain-name-generator/) - Scored two-word .com ideas checked against a snapshot of the zone. Made by the maintainer.
 - [Namelix](https://namelix.com/) - Generates short brandable business names.
+- [Nmmms](https://nmmms.com/) - Suggests brand names from a short brief and shows only those whose domain the registry reports as not registered.
 - [Panabee](https://www.panabee.com/) - Name ideas with domain and social handle availability.
 
 ## Availability and WHOIS or RDAP lookups
