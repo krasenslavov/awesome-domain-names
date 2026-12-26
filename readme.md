@@ -70,6 +70,7 @@ Tools, data and reading for choosing a name, checking whether it is free, learni
 - [Afternic](https://www.afternic.com/) - Marketplace connected to many registrars.
 - [NameBio](https://namebio.com/) - Database of historical domain sales.
 - [Sedo](https://sedo.com/) - Marketplace for buying and selling domains.
+- [domains.fun](https://domains.fun/domain-sale-commission-calculator) - Compares seller proceeds across domain marketplaces and calculates the price needed to reach a target after fees.
 
 ## Registrars and price comparison
 
